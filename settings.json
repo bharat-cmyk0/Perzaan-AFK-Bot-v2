@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
-    "version": "1.21.1"
+    "ip": "friendsonly010.aternos.me",
+    "port": 58656,
+    "version": "26.4.1"
   },
   "position": {
     "enabled": true,
